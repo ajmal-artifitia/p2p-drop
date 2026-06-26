@@ -1,0 +1,6 @@
+{
+  "name": "P2P Drop",
+  "description": "Secure, decentralized, serverless peer-to-peer file sharing via WebRTC QR codes.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

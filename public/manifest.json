@@ -1,0 +1,22 @@
+{
+  "name": "P2P Drop",
+  "short_name": "P2P Drop",
+  "description": "Secure, decentralized, serverless peer-to-peer file sharing via WebRTC QR codes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#4f46e5",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/p2pdrop/192/192",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://picsum.photos/seed/p2pdrop/512/512",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
